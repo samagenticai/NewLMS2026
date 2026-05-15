@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Custom Scrollbar for Chrome, Safari, and Edge */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px; /* Scrollbar ki choorayi */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #050505; /* Background ke saath match karega */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.2); /* Purple tint but very subtle */
+  border-radius: 20px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(168, 85, 247, 0.5); /* Hover par thoda bright hoga */
+}
+
+/* Firefox ke liye support */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(168, 85, 247, 0.2) #050505;
+}
